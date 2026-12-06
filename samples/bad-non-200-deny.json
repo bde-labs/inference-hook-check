@@ -1,0 +1,6 @@
+{
+  "response": {
+    "status": 403,
+    "body": "{\"action\": \"deny\"}"
+  }
+}
