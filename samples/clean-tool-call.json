@@ -1,0 +1,17 @@
+{
+  "request": {
+    "headers": {
+      "content-type": "application/json",
+      "user-agent": "anthropic-dlp/1",
+      "accept-encoding": "identity",
+      "webhook-id": "req-1",
+      "webhook-timestamp": "1764950400",
+      "webhook-signature": "v1,Xbqxp0CNiJKnhfWe/odR5U1g2lDQQIRfwUFQjQjTGSQ="
+    },
+    "body": "{\"type\":\"tool_call\",\"request_id\":\"req-1\",\"tenant_id\":null,\"session_id\":null,\"actor\":{\"type\":\"user\",\"id\":null,\"email_address\":\"user@localhost\"},\"source\":{\"application\":\"claude-ai\"},\"model\":null,\"messages\":[{\"role\":\"assistant\",\"content\":[{\"type\":\"tool_use\",\"id\":null,\"tool_name\":null,\"input\":null,\"tool_info\":{\"type\":\"third_party\",\"origin\":\"https://mcp.invalid\",\"verified_origin\":true}}]}]}"
+  },
+  "response": {
+    "status": 200,
+    "body": "{\"action\":\"deny\",\"deny_reason\":\"blocked\",\"reference_id\":\"eval_2026:001/a-b.c\"}"
+  }
+}
