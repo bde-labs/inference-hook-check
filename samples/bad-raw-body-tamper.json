@@ -1,0 +1,17 @@
+{
+  "request": {
+    "headers": {
+      "content-type": "application/json",
+      "user-agent": "anthropic-dlp/1",
+      "accept-encoding": "identity",
+      "webhook-id": "req-1",
+      "webhook-timestamp": "1764950400",
+      "webhook-signature": "v1,sbdKJdeYv2DSARCX0fdbZGNJ3IE03+7YZd5xnPw3I5E="
+    },
+    "body": "{\n  \"type\": \"prompt\",\n  \"request_id\": \"req-1\",\n  \"tenant_id\": null,\n  \"session_id\": null,\n  \"actor\": {\n    \"type\": \"user\",\n    \"id\": null,\n    \"email_address\": \"user@localhost\"\n  },\n  \"source\": {\n    \"application\": \"claude-ai\"\n  },\n  \"model\": null,\n  \"messages\": [\n    {\n      \"role\": \"user\",\n      \"content\": [\n        {\n          \"type\": \"text\",\n          \"text\": \"hello\"\n        },\n        {\n          \"type\": \"attachment\",\n          \"file_name\": null,\n          \"media_type\": null,\n          \"text\": null,\n          \"size_bytes\": null\n        }\n      ]\n    }\n  ]\n}"
+  },
+  "response": {
+    "status": 200,
+    "body": "{\"action\":\"allow\"}"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "request": {
+    "headers": {
+      "content-type": "application/json",
+      "user-agent": "anthropic-dlp/1",
+      "accept-encoding": "identity",
+      "webhook-id": "req-1",
+      "webhook-timestamp": "1764950400",
+      "webhook-signature": "v1,DlGim3gxj/a8uGCvFzOS3GX1bHqkyBtVknjaSMh7qrI="
+    },
+    "body": "{\"type\":\"file\",\"request_id\":\"req-1\",\"tenant_id\":null,\"session_id\":null,\"actor\":{\"type\":\"user\",\"id\":null,\"email_address\":\"user@localhost\"},\"source\":{\"application\":\"claude-ai\"},\"file\":{\"file_name\":\"sample\",\"media_type\":\"text/plain\",\"size_bytes\":12,\"sensitivity_labels\":{\"type\":\"found\",\"labels\":[{\"type\":\"mip\",\"label_id\":\"01234567-89ab-cdef-0123-456789abcdef\",\"entra_tenant_id\":\"01234567-89ab-cdef-0123-456789abcdef\"}]},\"content\":{\"type\":\"base64\",\"data\":\"c2FtcGxlIGJ5dGVz\"}}}"
+  },
+  "response": {
+    "status": 200,
+    "body": "{\"action\":\"allow\"}"
+  }
+}

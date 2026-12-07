@@ -1,0 +1,28 @@
+cd "$(dirname "$0")"
+set -eu
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest discover -s tests
+python3 -B -c '
+import subprocess
+import sys
+key = "whsec_+/+/ECAwQFBgcICQoLDA0PvvvgECAwQFBgcICQoLDA0="
+samples = [
+    ("clean-prompt.json", 0, True),
+    ("clean-tool-call.json", 0, True),
+    ("clean-file-mip.json", 0, True),
+    ("forward-compat.json", 0, True),
+    ("bad-raw-body-tamper.json", 1, True),
+    ("bad-expired-timestamp.json", 1, True),
+    ("bad-non-200-deny.json", 1, False),
+    ("bad-verdict-limits.json", 1, False),
+]
+for name, expected, signed in samples:
+    args = [sys.executable, "-B", "-m", "inference_hook_check"]
+    if signed:
+        args += ["--secret", key, "--now", "1764950400"]
+    result = subprocess.run(args + ["samples/" + name], capture_output=True)
+    assert result.returncode == expected and result.stdout and not result.stderr, name
+result = subprocess.run([sys.executable, "-B", "-m", "inference_hook_check", "missing-file"], capture_output=True)
+assert (result.returncode, result.stdout, result.stderr) == (2, b"", b"not-found\n")
+'
+test -z "$(find . -name '__pycache__' -o -name '*.pyc')"

@@ -1,0 +1,17 @@
+{
+  "request": {
+    "headers": {
+      "content-type": "application/json",
+      "user-agent": "anthropic-dlp/1",
+      "accept-encoding": "identity",
+      "webhook-id": "req-1",
+      "webhook-timestamp": "1764950400",
+      "webhook-signature": "v1,dbXTWrhPqZitAqclr11SGP+lQx7TQyluB6i3zr3iSI4= v2,YQ=="
+    },
+    "body": "{\"type\":\"prompt\",\"request_id\":\"req-1\",\"tenant_id\":null,\"session_id\":null,\"actor\":{\"type\":\"service_account\"},\"source\":{\"application\":\"claude-future-app\"},\"model\":null,\"messages\":[{\"role\":\"system_event\",\"content\":[{\"type\":\"audio_clip\"}]}],\"metadata\":{\"trace_env\":\"staging\"},\"future_top_field\":true}"
+  },
+  "response": {
+    "status": 200,
+    "body": "{\"action\":\"allow\",\"policy_version\":\"1\"}"
+  }
+}

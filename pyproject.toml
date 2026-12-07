@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inference-hook-check"
+version = "0.1.0"
+description = "Offline validator for saved Claude Enterprise Inference Hooks frames, signatures, and verdicts."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = []
+keywords = ["claude", "inference-hooks", "webhooks", "hmac", "validator", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+inference-hook-check = "inference_hook_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/inference-hook-check"
+Repository = "https://github.com/bde-labs/inference-hook-check"
+Issues = "https://github.com/bde-labs/inference-hook-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["inference_hook_check*"]
